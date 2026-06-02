@@ -1,0 +1,28 @@
+# KiCAD
+*-backups/
+*.kicad_sch-bak
+*.sch-bak
+*.bak
+*~
+*.lck
+
+# KiCAD cache and temp files
+fp-info-cache
+*.kicad_prl
+
+# Build and output directories
+fabrication/
+output/
+*.zip
+*.tar.gz
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
